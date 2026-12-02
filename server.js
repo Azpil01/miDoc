@@ -148,7 +148,7 @@ app.post("/api/v1/auth/register-doctor", async (req, res) => {
     const queryText = "INSERT INTO doctores (nombre, apellido_pat, apellido_mat, ced_prof, celular, email, especialidad, ubicacion_principal, password_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)";
     let queryValues = [nombre, apellido_pat, apellido_mat, ced_prof, celular, email, especialidad, ubicacion_principal, hashedPassword];
 
-    const [result] = await pool.query(queryText, queryValues)
+    const [result] = await pool.query(queryText, queryValues) //+Aplicamos la deestrtucturación para almancenar el primer elemento del arreglo del pool.query
     console.log("Profesionista registrado con éxito")
     console.log("Number of affected rows: ", result.affectedRows)
     console.log(`ID: ${result.insertId} assigned to user ${email}` )

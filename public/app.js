@@ -158,12 +158,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
         Swal.fire({
           icon: "success",
-          title: "¡Bienvenido!",
-          text: "Ya eres parte de Agenda Clínica",
+          title: "¡Bienvenid@!",
+          text: "Ya eres parte de Agenda Clínica. Ahora puedes iniciar sesión",
           confirmButtonColor: "#3085d6",
           customClass: {
             // title: "some-test" Se puede usar esta clase personalizada
           },
+        }).then(() => {
+          window.location.href = "index.html"
         });
 
         registerForm.reset();

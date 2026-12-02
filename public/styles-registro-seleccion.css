@@ -1,0 +1,123 @@
+:root {
+  --primary-color: #1e3d59;
+  --secondary-color: #17b978;
+  --bg-main: #f5f7fa;
+  --bg-card: #ffffff;
+  --text-dark: #333333;
+  --text-light: #777777;
+  --accent-blue: #4388cc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Quicksand', sans-serif;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+}
+
+.role-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.role-header {
+  text-align: center;
+  margin-bottom: 36px;
+  max-width: 560px;
+}
+
+.role-header h1 {
+  font-family: 'Alata', sans-serif;
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.role-header p {
+  color: var(--text-light);
+  font-size: 1.05rem;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 720px;
+  width: 100%;
+}
+
+.role-card {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  padding: 32px 28px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-decoration: none;
+  color: var(--text-dark);
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-blue);
+  box-shadow: 0 8px 20px rgba(30, 61, 89, 0.12);
+}
+
+.role-icon {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.role-card h2 {
+  font-family: 'Alata', sans-serif;
+  font-size: 1.35rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.role-card p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.role-cta {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.role-card:hover .role-cta {
+  background-color: var(--secondary-color);
+}
+
+.back-link {
+  margin-top: 32px;
+  color: var(--accent-blue);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
