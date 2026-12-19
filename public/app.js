@@ -272,6 +272,47 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
+//******* Función para hacer el login     ************/
+
+document.addEventListener("DOMContentLoaded", () => {
+  const loginForm = document.getElementById("lgn-form");
+
+  if (loginForm) {
+    loginForm.addEventListener("submit", async (e) => {
+      console.log("Hello")
+      e.preventDefault();
+
+      const datosLogin = {
+        email: document.querySelector('input[name="loginEmail"]').value,
+        password: document.querySelector('input[name="loginPassword"]').value
+      };
+      console.log(`El correo: ${datosLogin.email} se usará para iniciar sesión`);
+      try {
+        const res = await fetch("/api/v1/login", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(datosLogin),
+        });
+        if (res.status === 500) {
+          console.log("Correo registrado");
+        }
+        if (!res.ok) {
+          throw new Error ("Hubo un problema al intentar hacer el login")
+        }
+        const result = await res.json()
+        console.log("Login exitoso en el API: ", result)
+      }
+      catch(error) {
+        console.error("Error en el registro: ", error)
+      }
+    })
+  }
+})
+
+
+
 //******* Función para conectar FullCalendar     ************/
 
 document.addEventListener("DOMContentLoaded", function () {

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Mi Agenda Clínica</title>
+    <link rel="stylesheet" href="styles-login.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alata&family=Kedebideri:wght@400;500;600;700;800;900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Noto+Sans+Display:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="login-container">
+        <div class="left-panel">
+            <div class="background-img">
+                <img src="images/AC1.png" alt="">
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="login-form">
+                <div class="title">
+                    <h2>Iniciar Sesión</h2>
+                </div>
+                <form action="" id="lgn-form">
+                    <div class="login-body">
+                        <div class="top-row">
+                            <input type="email" name="loginEmail" id="login-email" placeholder="Correo Electrónico"
+                                required>
+                        </div>
+                        <div class="second-row">
+                            <input type="password" name="loginPassword" id="login-password" placeholder="Contraseña"
+                                required>
+                        </div>
+                        <div class="third-row">
+                            <div class="remember-me">
+                                <label for="recordarme">Recordarme</label>
+                                <input type="checkbox" name="recordarme" id="recordareme">
+                            </div>
+
+                            <a href="">¿Olvidaste tu contraseña?</a>
+                        </div>
+                        <div class="login-btn">
+                            <button type="submit" class="lgn-btn">
+                                Ingresar
+                            </button>
+                        </div>
+                        <div class="last-row">
+                            <p>¿No tienes cuenta?</p>
+                            <a href="seleccionar-registro.html">Regístrate aquí</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js?v=1.2"></script>
+</body>
+
+</html>

@@ -180,6 +180,15 @@ app.get("/api/v1/citas/doctor/:doctor_id", async (req, res) => {
 })
 
 
+//*********Endpoint para hacer login ***********/
+
+app.post("/api/v1/login", async (req, res) => {
+  const {email, password} = req.body
+  console.log(email)
+  res.json("Hello")
+})
+
+
 
 const PORT = Number(process.env.PORT) || 3000;
 
